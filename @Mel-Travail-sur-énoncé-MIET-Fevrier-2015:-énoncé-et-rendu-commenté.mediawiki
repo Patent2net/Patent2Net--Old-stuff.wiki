@@ -301,6 +301,8 @@ Le problème vient de la fonction FormateGephi dans le fichier OPS2NetUtils2.py
 il faut enlever la ligne 428
 On nettoie le fichier OPS2NetUtils2.py car les fonctions formate et formate2 ainsi que celles qui les appellent sont inutiles.
 
-4.3)Je n'ai plus de temps de me pencher sur cette question vu le nombres de corrections que j'ai du faire avant. Et surtout le temps que ça m'a pris pour "décoder" le code existant: plein de morceaux en trop, de fonctions dupliquées obsolètes, et des commentaires quasi absents. Le code de base est très difficilement accessible, et le travail en devient extrêmement fastidieux.
+4.3)Je n'ai plus de temps de me pencher sur cette question vu le nombres de corrections que j'ai du faire avant. Et surtout le temps que ça m'a pris pour "décoder" le code existant: plein de morceaux en trop, de fonctions dupliquées obsolètes, et des commentaires quasi inexistants. Le code de base est très difficilement accessible, et le travail en devient extrêmement fastidieux.
 
-Je vais héberger les scripts avec mes corrections.
+Je vais héberger les scripts avec mes propositions de corrections, j'en donne la liste et le lien github dans mon autre publication wiki:
+https://github.com/Patent2net/Patent2Net/wiki/@Mel-Travail-sur-%C3%A9nonc%C3%A9-MIET-Fevrier-2015-:liste-des-fichiers-modifi%C3%A9s-dans-le-dossier-development
+
