@@ -1,6 +1,9 @@
 Rendu devoir : Liste des fichiers modifiés dans le dossier development 
 
-lien github: https://github.com/Melaxi/Patent2Net 
+lien github: 
+https://github.com/Melaxi/Patent2Net 
+
+https://github.com/Melaxi/Patent2Net/tree/master/Development
 
 Update OPS2NetUtils2.py 
 
