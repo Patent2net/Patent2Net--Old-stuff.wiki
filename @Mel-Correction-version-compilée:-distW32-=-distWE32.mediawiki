@@ -1,4 +1,4 @@
-La version Patent2net compilée:
+La version Patent2net compilée (bonus, non demandé):
 
 Corrections à faire dans le dossier distW32 hébergé sur github:
 *On modifie les noms:
