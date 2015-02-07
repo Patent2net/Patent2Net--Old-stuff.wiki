@@ -57,7 +57,7 @@ l'injecter dans le python pour qu'il l'écrire correctement)...
 
                                                 Réponses                          
 1) et 2) ok
- 
+ <h1> cf. commentaire sur page install GitHub proposée par Myriem</h1>
 3) La version Patent2net compilée:
 <h1>faux... celle-ci était livrée pour exemple de ce que l'on doit obtenir. </h1>
 Corrections à faire dans le dossier distW32 hébergé sur github:
