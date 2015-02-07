@@ -59,6 +59,7 @@ l'injecter dans le python pour qu'il l'écrire correctement)...
 1) et 2) ok
  
 3) La version Patent2net compilée:
+<h1>faux... celle-ci était livrée pour exemple de ce que l'on doit obtenir. </h1>
 Corrections à faire dans le dossier distW32 hébergé sur github:
 *On modifie les noms:
 distW32 devient distWE32
@@ -87,6 +88,7 @@ La requête se fait sur "foie gras": le fichier à lancer n'est pas compile.bat 
 4)
 4.0) et 4.1)
 Impossible de réaliser la demande telle quelle
+Faux : Pas besoin d'exécuter pour voir les redondances de code. Options Pylint et Navigation par structure dans l'éditeur spyder. A la main çà se fait aussi. :-)
 
 Corrections à faire dans le dossier development:
 
@@ -102,27 +104,29 @@ DataDirectory: FoieGras
 
 ==========>Deuxième étape avec spyder et la console python:
 *Dans OPSGatherPatentsv2:
-l 32 remplacer fic = open('..//cles-epo.txt', 'r')
+l 32 remplacer fic = open('..//cles-epo.txt', 'r') # ou placer vos clé au niveau supérieur aussi...
 par fic = open('cles-epo.txt', 'r')
 l 77 remplacer with open("..//Requete.cql", "r") as fic: par 
-with open("requete.cql", "r") as fic:
-l 314 remplacer FormateExport.exe=FormateExport.py
+with open("requete.cql", "r") as fic: # idem
+l 314 remplacer FormateExport.exe=FormateExport.py # oui çà c'est pour la version compilée. Un commutateur avec un if c'est bien aussi pour gérer les deux versions : débogage et compilation 
 
 **dans FormateExport.py
 l 178  remplacer Modele.html= ModeleFamilleDist.html
 on doit avoir: Modele = "ModeleFamilleDist.html"
 l 228 remplacer  Pivot.html= PivotDist.html
 on doit avoir ModelePivot = "PivotDist.html"
-
+çà marche mais cf au dessus
 ***dans formateEXportFamilies.py
 l  187  remplacer ModeleFamille.html=ModeleFamilleDist.html
 on doit avoir Modele = "ModeleFamilleDist.html"
 l 221 remplacer Pivot.html=PivotDist.html
 
+pas a faire
 ****dans le fichier P2N-Authors.py
 l 21 with open("..//Requete.cql", "r") as fic:doit être remplacé
 par with open("requete.cql", "r") as fic:
 on remplace tous les .exe par .py l 596 à l 601
+idem que précédemment
 
 *****dans le fichier P2N-Applicants.py
 l 21 with open("..//Requete.cql", "r") as fic:doit être remplacé
@@ -133,6 +137,7 @@ Une fois que c'est réalisé, on lance : OPSGatherPatentsv2.py dans la console .
 Bug: Impossible de lancer P2N-AuthorsApplicants.py tel quel
 Solution:
 l 20 ndf= sys.argv[1] ne marche pas, on le met en commentaire.
+ou alors on passe un paramètre au script....
 
 et ajout de:
 On récupère la requête et les noms des fichiers de travail
@@ -150,7 +155,7 @@ with open("requete.cql", "r") as fic:
 *idem dans P2N-InventorCrossTech.py
 *idem dans P2N-V5.py
 
-
+BIEN, çà c'est avancer !
 Test de lancement: On lance OPSGAtherPatentsV2.py , on obtient les données sauf les réseaux gephi.
 
 
@@ -236,10 +241,12 @@ Les fonctions communes aux fichiers:
                 return Brev['representative']
         return 0
 
+OUI
 Création du fichier : P2N-Biblio.py probleme de syntaxe impossible de mettre un tiret
 donc création du fichier P2NBiblio.py
 (=>ligne à ajouter dans tous les fichiers P2N-nomduréseau.py, from P2NBiblio import *
 dans lequel on met les fonctions.
+Les bibli existantes c'était bien ausssi... mais OK? Une pour OPS, une pour P2N...
 
 ==========> Quatrième étape:
 Tester tous les scripts P2N-nomduréseau.py une fois la bibliothèque faite:
@@ -301,6 +308,7 @@ Après debogage, et différent tests(des print ça et là), sachant que en debog
 Le problème vient de la fonction FormateGephi dans le fichier OPS2NetUtils2.py
 
 il faut enlever la ligne 428
+Non çà casserait les formatage. 
 
 On nettoie le fichier OPS2NetUtils2.py car les fonctions formate et formate2 ainsi que celles qui les appellent sont inutiles.
 
