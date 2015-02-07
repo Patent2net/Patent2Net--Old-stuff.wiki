@@ -1,3 +1,6 @@
+Tout ce qui suit est effectivement nécessaire au cas où vous souhaitez créer votre propre application dérivée de Patent2Net. Ce que je préconnisais suffisait amplement : client github pour windows, clonage local, edition, proposition de modification. 10 minutes d'installation. 
+
+------
 Vu la difficulté de se servir de github pour des novices en programmation voici un lien avec un tutoriel car se servir de github ne vient pas de façon innée...
 
 Tuto explicatif : mais c'est quoi github??? et démarches de base:
@@ -12,6 +15,7 @@ https://help.github.com/articles/set-up-git/#platform-windows
 Aide github en anglais( pour faire une fork(fourche)) https://help.github.com/articles/fork-a-repo/
 
 En gros il faut copier la version de Patent2Net dans son compte et ensuite on peut éditer et proposer les modifs, pour faire simple il vaut mieux se limiter à ça que de se lancer dans les lignes de commande... 
+
 
 Lien pour Patent2Net: https://github.com/Patent2net/Patent2Net , copier une fourche sur son propre compte: cliquer sur le bouton fork en haut à droite et hop!!
 
